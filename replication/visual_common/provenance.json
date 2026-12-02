@@ -1,0 +1,12 @@
+{
+  "encoder": "CORnet-S, decoder avgpool",
+  "source_key": "cmat_layer_decoder_avgpool",
+  "n_landmarks": 1024,
+  "rng_seed": 200,
+  "all_concepts_excluded_from_landmarks": 372,
+  "eligible_reference_concepts": 1482,
+  "n_exact_eeg1_images": 200,
+  "n_exact_eeg2_images": 200,
+  "overlap_test_concepts": 28,
+  "overlap_test_images": 0
+}

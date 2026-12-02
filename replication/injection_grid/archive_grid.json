@@ -1,0 +1,65 @@
+{
+  "source": "NewTE outputs/x8_calibration/x8_calibration.json, archived THINGS-EEG2 six-property thresholds, original visual features/scoring and legacy held-out scaling",
+  "windows": [
+    114,
+    210,
+    314,
+    450
+  ],
+  "properties": {
+    "size": {
+      "legacy_image_reference": 0.0717,
+      "legacy_r80": [
+        0.07703305357024172,
+        0.11725161646241633,
+        0.1392044285722528,
+        0.07331361937894602
+      ]
+    },
+    "liveliness": {
+      "legacy_image_reference": 0.1923,
+      "legacy_r80": [
+        0.023219868207435452,
+        0.08724320086733334,
+        0.01384482620637152,
+        0.05324808051011053
+      ]
+    },
+    "manmade": {
+      "legacy_image_reference": 0.2482,
+      "legacy_r80": [
+        0.015090935531192912,
+        0.08980645476437342,
+        0.02406822046178035,
+        0.019547542991853496
+      ]
+    },
+    "graspability": {
+      "legacy_image_reference": 0.0922,
+      "legacy_r80": [
+        0.12209854737036645,
+        0.06656861246751944,
+        0.03610808163915268,
+        0.042664468134597344
+      ]
+    },
+    "pleasantness": {
+      "legacy_image_reference": 0.0451,
+      "legacy_r80": [
+        0.08246092425558135,
+        0.06749232138559047,
+        0.03199036089369891,
+        0.07595224495997017
+      ]
+    },
+    "movability": {
+      "legacy_image_reference": -0.0057,
+      "legacy_r80": [
+        0.05101520626250952,
+        0.010155580521061167,
+        0.002962421034012593,
+        0.008782981315957707
+      ]
+    }
+  }
+}

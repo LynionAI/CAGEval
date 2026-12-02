@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "CAGEval"
+version = "0.1.0"
+description = "Category-aware evaluation of EEG–image fusion gains"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "scipy>=1.11", "scikit-learn>=1.4"]
+
+[project.optional-dependencies]
+paper = ["pandas>=2", "matplotlib>=3.8", "pymupdf>=1.24", "mne>=1.7"]
+
+[tool.setuptools]
+packages = ["cageval", "things_eeg_controls"]
+
+[tool.setuptools.package-data]
+things_eeg_controls = ["reference.json"]

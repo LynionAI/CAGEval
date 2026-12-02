@@ -1,0 +1,12 @@
+{
+  "gamma0_D_u_plugin_mean": 0.10153657923886579,
+  "gamma0_D_u_cf_mean": 0.8568873256427487,
+  "gamma0_cv_mean": 0.013234423391297014,
+  "gamma0_predicted_mean": 0.17765715258559459,
+  "gamma0_predicted_cf_mean": 0.8389879798292899,
+  "lambda_plugin_abs_mean": 0.03080234369452694,
+  "lambda_cf_abs_mean": 0.47690386505780563,
+  "corr_cv_plugin": 0.5941182263002811,
+  "corr_cv_cf": 0.30742138238370337,
+  "n_rows": 160
+}

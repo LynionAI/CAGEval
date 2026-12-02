@@ -1,0 +1,28 @@
+{
+  "model": "OpenCLIP ViT-H-14",
+  "pretrained": "laion2b_s32b_b79k",
+  "repository": "https://huggingface.co/laion/CLIP-ViT-H-14-laion2B-s32B-b79K",
+  "revision": "1c2b8495b28150b8a4922ee1c8edee224c284c0c",
+  "stimuli": "https://nemar.org/dataset/on003825",
+  "validation_comparison": "https://huggingface.co/datasets/LidongYang/EEG_Image_decode",
+  "weight_dtype": "torch.float16",
+  "descriptors": "L2-normalized CLIP projected class tokens",
+  "stimulus_preprocess": "RGB, bicubic shortest-side resize to 224, 224 center crop, OpenCLIP checkpoint channel mean/std",
+  "split_files": {
+    "eeg2": [
+      200,
+      1024
+    ],
+    "eeg1": [
+      200,
+      1024
+    ]
+  },
+  "comparison_eeg2_vs_published": {
+    "n": 200,
+    "median_cosine": 0.9634183645248413,
+    "min_cosine": 0.8172528147697449,
+    "mean_cosine": 0.9603821039199829,
+    "top1_count": 200
+  }
+}

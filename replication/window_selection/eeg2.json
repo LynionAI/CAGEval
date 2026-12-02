@@ -1,0 +1,38 @@
+{
+  "n_participants": 10,
+  "properties": [
+    "moves",
+    "manmade",
+    "pleasantness"
+  ],
+  "n_calibration": 499,
+  "n_evaluation": 499,
+  "nominal_windows": [
+    210,
+    114,
+    314,
+    450
+  ],
+  "methods": [
+    "fixed_window_null",
+    "selection_matched_null"
+  ],
+  "mean_rates": [
+    [
+      0.04963259853039414,
+      0.04963259853039414
+    ],
+    [
+      0.09412157648630594,
+      0.05257181028724116
+    ],
+    [
+      0.12825651302605212,
+      0.05130260521042084
+    ],
+    [
+      0.1618570474281897,
+      0.05103540414161655
+    ]
+  ]
+}
